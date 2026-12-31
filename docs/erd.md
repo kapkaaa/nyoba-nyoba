@@ -3,7 +3,7 @@ Penjelasan relasi
     di ambil dari id guru lalu di sambungin ke id_guru. Jadi tiap buat pelajaran harus ngisi id_guru, per 1 pelajaran cuman bisa 1 guru, sedangkan 1 guru bisa lebih dari 1 pelajaran
 
 2. relasi one to many dari kelas ke siswa
-    di ambil dari id guru lalu di sambungin ke id_kelas. siswa cuman bisa milih 1 kelas, tapi 1 kelas bisa punya banyak siswa
+    di ambil dari id kelas lalu di sambungin ke id_kelas. siswa cuman bisa milih 1 kelas, tapi 1 kelas bisa punya banyak siswa
 
 3. relasi many to many dari kelas ke pelajaran nambah tabel baru
     -id kelas ke id_kelas yang ada di kelas_pelajaran
